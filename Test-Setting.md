@@ -10,3 +10,8 @@ Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.8.0_51.jdk/Content
 Using CLASSPATH:       /Users/zhamricheani/Tomcat-8.0.48/bin/bootstrap.jar:/Users/zhamricheani/Tomcat-8.0.48/bin/tomcat-juli.jar  
 Tomcat started.  
  Tomcat-8.0.48 $   
+
+### Access Tomcat Server
+```
+http://localhost:8080
+```
