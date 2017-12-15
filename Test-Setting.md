@@ -21,3 +21,9 @@ http://localhost:8080
 ```
  Tomcat-8.0.48 $ bin/shutdown.sh
 ```
+> Using CATALINA_BASE:   /Users/zhamricheani/Tomcat-8.0.48  
+Using CATALINA_HOME:   /Users/zhamricheani/Tomcat-8.0.48  
+Using CATALINA_TMPDIR: /Users/zhamricheani/Tomcat-8.0.48/temp  
+Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.8.0_51.jdk/Contents/Home  
+Using CLASSPATH:       /Users/zhamricheani/Tomcat-8.0.48/bin/bootstrap.jar:/Users/zhamricheani/Tomcat-8.0.48/bin/tomcat-juli.jar  
+ Tomcat-8.0.48 $   
