@@ -1,4 +1,4 @@
-### Test Tomcat
+### Start Tomcat:
 ```bash
  Tomcat-8.0.48 $ bin/startup.sh 
 ```
@@ -11,8 +11,13 @@ Using CLASSPATH:       /Users/zhamricheani/Tomcat-8.0.48/bin/bootstrap.jar:/User
 Tomcat started.  
  Tomcat-8.0.48 $   
 
-### Access Tomcat Server
+### Access Tomcat Server:
 ```
 http://localhost:8080
 ```
 ![Tomcat started](https://github.com/zhamri/MyClass-JSP/blob/master/src/main/webapp/Tomcat.png)
+
+### Shutdown Tomcat:
+```
+ Tomcat-8.0.48 $ bin/shutdown.sh
+```
